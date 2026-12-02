@@ -32,13 +32,23 @@ const day = Math.floor(elapsed / MS_PER_DAY) + 1;
 const daysInYear = Math.round(total / MS_PER_DAY);
 const filled = (1000 * progress).toFixed(2);
 
+const segments = 50;
+const filledSegments = Math.floor(progress * segments);
+const segmentWidth = 1000 / segments;
+const dots = Array.from({ length: segments }, (_, i) => {
+  const x = i * segmentWidth;
+  const isFilled = i < filledSegments;
+  const fill = isFilled ? "#E8A33D" : "#1E2832";
+  return `<rect x="${x}" y="0" width="${segmentWidth * 0.6}" height="8" rx="2" fill="${fill}"/>`;
+}).join("");
+
 const bar = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="8" viewBox="0 0 1000 8" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">${year} progress: ${percent}% elapsed</title>
   <desc id="desc">Day ${day} of ${daysInYear}.</desc>
 
-  <rect width="1000" height="8" rx="4" fill="#1E2832"/>
-  <rect width="${filled}" height="8" rx="4" fill="#E8A33D"/>
+  <rect width="1000" height="8" rx="4" fill="#0d1117"/>
+  ${dots}
 </svg>`;
 
 const block = `<!-- YEAR_PROGRESS:START -->
