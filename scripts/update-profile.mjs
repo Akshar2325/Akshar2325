@@ -5,7 +5,7 @@
  * - Writes assets/year-progress.svg (a thin green progress bar)
  * - Updates the year progress and last-updated blocks in README.md
  *
- * Runs daily from .github/workflows/profile.yml. Uses only Node built-ins.
+ * Runs daily from .github/workflows/update-profile.yml. Uses only Node built-ins.
  */
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -33,15 +33,24 @@ const daysInYear = Math.round(total / MS_PER_DAY);
 
 const barWidth = 1000;
 const barHeight = 4;
-const filledWidth = (barWidth * progress).toFixed(2);
+const tickWidth = 6;
+const tickGap = 7;
+const tickCount = Math.floor((barWidth + tickGap) / (tickWidth + tickGap));
+const filledTicks = Math.round(tickCount * progress);
+
+const ticks = Array.from({ length: tickCount }, (_, index) => {
+  const x = index * (tickWidth + tickGap);
+  const width = Math.min(tickWidth, barWidth - x);
+  const fill = index < filledTicks ? "#22C55E" : "#1E2832";
+  return `  <rect x="${x}" y="0" width="${width}" height="${barHeight}" rx="2" fill="${fill}"/>`;
+}).join("\n");
 
 const bar = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${barWidth}" height="${barHeight}" viewBox="0 0 ${barWidth} ${barHeight}" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">${year} progress: ${percent}% elapsed</title>
   <desc id="desc">Day ${day} of ${daysInYear}.</desc>
 
-  <rect width="${barWidth}" height="${barHeight}" rx="2" fill="#1E2832"/>
-  <rect width="${filledWidth}" height="${barHeight}" rx="2" fill="#22C55E"/>
+${ticks}
 </svg>`;
 
 const block = `<!-- YEAR_PROGRESS:START -->

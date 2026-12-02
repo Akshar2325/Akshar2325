@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="500" viewBox="0 0 420 500" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Akshar Bhesaniya — terminal</title>
+  <desc id="desc">Terminal output: Akshar is an SDE-2 at Square Infosoft in Surat, India, working on agentic AI and backend systems with NestJS, TypeScript, PostgreSQL, Claude Code, Codex and MCP.</desc>
+
+  <style>
+    .ln { opacity: 0; animation: rise 0.28s ease-out both; }
+    .l1 { animation-delay: 0.12s; }
+    .l2 { animation-delay: 0.22s; }
+    .l3 { animation-delay: 0.32s; }
+    .l4 { animation-delay: 0.42s; }
+    .l5 { animation-delay: 0.52s; }
+    .l6 { animation-delay: 0.62s; }
+    .l7 { animation-delay: 0.72s; }
+    .l8 { animation-delay: 0.82s; }
+    .l9 { animation-delay: 0.92s; }
+    .l10 { animation-delay: 1.02s; }
+    .l11 { animation-delay: 1.12s; }
+    .l12 { animation-delay: 1.22s; }
+    .l13 { animation-delay: 1.32s; }
+    .l14 { animation-delay: 1.42s; }
+    .l15 { animation-delay: 1.52s; }
+    .cur { opacity: 0; animation: appear 0.01s linear 1.70s forwards, blink 1.05s step-end 1.70s infinite; }
+    @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes appear { to { opacity: 1; } }
+    @keyframes blink { 0%, 45% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ln, .cur { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="card">
+      <rect width="420" height="500" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="420" height="500" fill="#0B0F14"/>
+
+    <rect width="420" height="40" fill="#0E141B"/>
+    <circle cx="20" cy="20" r="4.5" fill="#2A3540"/>
+    <circle cx="35" cy="20" r="4.5" fill="#2A3540"/>
+    <circle cx="50" cy="20" r="4.5" fill="#2A3540"/>
+    <text x="66" y="24.5" fill="#6B7684" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">akshar@square — zsh</text>
+    <line x1="0" y1="40" x2="420" y2="40" stroke="#1E2832"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve">
+      <text class="ln l1" x="20" y="74"><tspan fill="#6EE7B7">$</tspan><tspan fill="#E6EDF3"> whoami</tspan></text>
+      <text class="ln l2" x="20" y="100" fill="#8B98A9">akshar — sde-2</text>
+      <text class="ln l3" x="20" y="126" fill="#8B98A9">@ square infosoft</text>
+      <text class="ln l4" x="20" y="152" fill="#5B6675">surat, india</text>
+
+      <text class="ln l5" x="20" y="188"><tspan fill="#6EE7B7">$</tspan><tspan fill="#E6EDF3"> cat focus.json</tspan></text>
+      <text class="ln l6" x="20" y="214" fill="#8B98A9">{</text>
+      <text class="ln l7" x="36" y="240"><tspan fill="#E8A33D">"shipping"</tspan><tspan fill="#8B98A9">:</tspan></text>
+      <text class="ln l8" x="51" y="266"><tspan fill="#8B98A9">[</tspan><tspan fill="#6EE7B7">"agentic AI", "backend systems"</tspan><tspan fill="#8B98A9">],</tspan></text>
+      <text class="ln l9" x="36" y="292"><tspan fill="#E8A33D">"daily"</tspan><tspan fill="#8B98A9">:</tspan></text>
+      <text class="ln l10" x="51" y="318"><tspan fill="#8B98A9">[</tspan><tspan fill="#6EE7B7">"NestJS", "TypeScript", "PostgreSQL"</tspan><tspan fill="#8B98A9">],</tspan></text>
+      <text class="ln l11" x="36" y="344"><tspan fill="#E8A33D">"agents"</tspan><tspan fill="#8B98A9">:</tspan></text>
+      <text class="ln l12" x="51" y="370"><tspan fill="#8B98A9">[</tspan><tspan fill="#6EE7B7">"Claude Code", "Codex", "MCP"</tspan><tspan fill="#8B98A9">],</tspan></text>
+      <text class="ln l13" x="36" y="396"><tspan fill="#E8A33D">"status"</tspan><tspan fill="#8B98A9">: </tspan><tspan fill="#6EE7B7">"open to collaborations"</tspan></text>
+      <text class="ln l14" x="20" y="422" fill="#8B98A9">}</text>
+      <text class="ln l15" x="20" y="448"><tspan fill="#6EE7B7">$</tspan><tspan fill="#E6EDF3"> </tspan></text>
+    </g>
+
+    <rect class="cur" x="34" y="435" width="8" height="16" rx="1" fill="#22C55E"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="419" height="499" rx="11.5" stroke="#1E2832"/>
+</svg>
