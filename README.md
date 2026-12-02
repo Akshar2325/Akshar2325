@@ -78,4 +78,4 @@ Earlier I led CodeHives, AlgoZenith, and GDSC at GECP, running sessions for 2,00
   </picture>
 </p>
 
-<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 17:11 UTC<!-- LAST_UPDATED:END --></sub>
+<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 17:16 UTC<!-- LAST_UPDATED:END --></sub>
