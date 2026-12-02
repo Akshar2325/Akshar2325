@@ -137,4 +137,4 @@ Open to conversations about agentic AI tooling, MCP workflows, backend architect
   <a href="https://marketplace.visualstudio.com/publishers/akshar-bhesaniya"><img src="https://img.shields.io/badge/VS_Code_Marketplace-111820?style=flat-square&logo=visualstudiocode&logoColor=E8A33D" alt="VS Code Marketplace" /></a>
 </p>
 
-<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 11:56 UTC<!-- LAST_UPDATED:END --></sub>
+<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 12:01 UTC<!-- LAST_UPDATED:END --></sub>
