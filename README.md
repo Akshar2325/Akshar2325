@@ -92,7 +92,7 @@ More experiments and older work on [GitHub](https://github.com/Akshar2325?tab=re
 
 <!-- LANGUAGES:START -->
 <p align="center">
-  <img width="100%" src="./assets/languages.svg" alt="Active language mix across 12 public repositories: TypeScript 66.7%, CSS 16.7%, HTML 8.3%, Python 8.3%" />
+  <img width="100%" src="./assets/languages.svg" alt="Active language mix across 13 public repositories: TypeScript 61.5%, CSS 15.4%, HTML 7.7%, JavaScript 7.7%, Python 7.7%" />
 </p>
 <!-- LANGUAGES:END -->
 
@@ -120,4 +120,4 @@ I am up for conversations about agentic AI tooling, MCP workflows, backend archi
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/Akshar2325/Akshar2325?color=6EE7B7&style=flat-square" alt="MIT license" /></a>
 </p>
 
-<sub>Profile data refreshed <!-- LAST_UPDATED:START -->2026-12-02 11:36 UTC<!-- LAST_UPDATED:END --> · MIT licensed · built with Markdown, SVG, and GitHub Actions.</sub>
+<sub>Profile data refreshed <!-- LAST_UPDATED:START -->2026-12-02 11:39 UTC<!-- LAST_UPDATED:END --> · MIT licensed · built with Markdown, SVG, and GitHub Actions.</sub>
