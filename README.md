@@ -15,7 +15,7 @@
 <tr>
 <td width="50%" valign="top" style="padding: 0 24px 0 0;">
 
-## profile
+## Profile
 
 SDE-2 at **Square Infosoft**. I build agentic AI tooling and the production backends behind it: LLM tool calling, MCP workflows, OpenAI-compatible model proxies, and the NestJS / PostgreSQL / Redis services that keep them reliable.
 
@@ -44,44 +44,49 @@ $ cat focus.json
 </tr>
 </table>
 
-## selected work
+## Selected Work
 
 - **[Speakeasy](https://spkeasy.com)** — multi-tenant live entertainment and venue discovery platform with role-based access for doormen, managers, staff, and consumers. `NestJS` `PostgreSQL` `Redis` `BullMQ` `Stripe`
 - **[Invie](https://invieapp.com)** — backend for an event management iOS app: events, attendees, notifications, and cloud delivery. `NestJS` `PostgreSQL` `GitHub Actions`
 - **[Cloudflare AI for Copilot](https://marketplace.visualstudio.com/items?itemName=akshar-bhesaniya.cloudflare-for-copilot)** and **[Antigravity for Copilot](https://marketplace.visualstudio.com/items?itemName=akshar-bhesaniya.antigravity-copilot-enhanced)** — VS Code extensions that bring Cloudflare Workers AI and Antigravity models into Copilot Chat, with tool calling, reasoning models, and quota tracking. 3,000+ combined installs. `TypeScript` `VS Code API` `MCP`
 - **[Codey](https://codeybyakshar.vercel.app)** — real-time code editor with code execution and snippet sharing. `Next.js` `Monaco` `Convex`
 
-## stack
+## Stack
 
-### backend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,py,fastapi,postgres,mongodb,redis,docker&theme=dark&perline=11" alt="Backend: TypeScript, JavaScript, Node.js, NestJS, Express, Python, FastAPI, PostgreSQL, MongoDB, Redis, Docker" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Xcode-1575F9?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
 </p>
 
-### frontend & tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,git,githubactions,linux,vscode&theme=dark&perline=7" alt="Frontend & Tools: React, Next.js, Tailwind CSS, Git, GitHub Actions, Linux, VS Code" />
-</p>
-
-### AI / cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cloudflare,azure,gcp,vercel&theme=dark&perline=4" alt="AI / Cloud: Cloudflare, Azure, GCP, Vercel" />
-</p>
-
-### apple development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=swift,xcode&theme=dark&perline=2" alt="Apple: Swift, Xcode" />
-</p>
-
-## 2026 in progress
+## 2026 in Progress
 
 <!-- YEAR_PROGRESS:START -->
 <p><strong>2026</strong> — 91.92% elapsed · day 336 of 365</p>
 
 <p><img src="./assets/year-progress.svg" width="100%" alt="2026 progress bar at 91.92%" /></p>
 <!-- YEAR_PROGRESS:END -->
-
-## contribution graph
 
 <p align="center">
   <picture>
@@ -91,14 +96,4 @@ $ cat focus.json
   </picture>
 </p>
 
-## connect
-
-Open to conversations about agentic AI tooling, MCP workflows, backend architecture, and developer experience. Email is the fastest way to reach me.
-
-<p align="center">
-  <a href="mailto:aksharbhesaniya@gmail.com"><img src="https://img.shields.io/badge/Email-111820?style=flat-square&logo=gmail&logoColor=E8A33D" alt="Email Akshar" /></a>
-  <a href="https://linkedin.com/in/akshar-bhesaniya"><img src="https://img.shields.io/badge/LinkedIn-111820?style=flat-square&logo=linkedin&logoColor=E8A33D" alt="LinkedIn" /></a>
-  <a href="https://marketplace.visualstudio.com/publishers/akshar-bhesaniya"><img src="https://img.shields.io/badge/VS_Code_Marketplace-111820?style=flat-square&logo=visualstudiocode&logoColor=E8A33D" alt="VS Code Marketplace" /></a>
-</p>
-
-<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 11:56 UTC<!-- LAST_UPDATED:END --></sub>
+<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 12:15 UTC<!-- LAST_UPDATED:END --></sub>

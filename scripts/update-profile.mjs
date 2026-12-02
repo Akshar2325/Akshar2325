@@ -2,7 +2,7 @@
 /**
  * Refresh the profile's data-driven pieces.
  *
- * - Writes assets/year-progress.svg (a single slim bar)
+ * - Writes assets/year-progress.svg (a thin green progress bar)
  * - Updates the year progress and last-updated blocks in README.md
  *
  * Runs daily from .github/workflows/profile.yml. Uses only Node built-ins.
@@ -30,25 +30,18 @@ const progress = elapsed / total;
 const percent = Number((progress * 100).toFixed(2));
 const day = Math.floor(elapsed / MS_PER_DAY) + 1;
 const daysInYear = Math.round(total / MS_PER_DAY);
-const filled = (1000 * progress).toFixed(2);
 
-const segments = 50;
-const filledSegments = Math.floor(progress * segments);
-const segmentWidth = 1000 / segments;
-const dots = Array.from({ length: segments }, (_, i) => {
-  const x = i * segmentWidth;
-  const isFilled = i < filledSegments;
-  const fill = isFilled ? "#E8A33D" : "#1E2832";
-  return `<rect x="${x}" y="0" width="${segmentWidth * 0.6}" height="8" rx="2" fill="${fill}"/>`;
-}).join("");
+const barWidth = 1000;
+const barHeight = 4;
+const filledWidth = (barWidth * progress).toFixed(2);
 
 const bar = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="8" viewBox="0 0 1000 8" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="${barWidth}" height="${barHeight}" viewBox="0 0 ${barWidth} ${barHeight}" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">${year} progress: ${percent}% elapsed</title>
   <desc id="desc">Day ${day} of ${daysInYear}.</desc>
 
-  <rect width="1000" height="8" rx="4" fill="#0d1117"/>
-  ${dots}
+  <rect width="${barWidth}" height="${barHeight}" rx="2" fill="#1E2832"/>
+  <rect width="${filledWidth}" height="${barHeight}" rx="2" fill="#22C55E"/>
 </svg>`;
 
 const block = `<!-- YEAR_PROGRESS:START -->
