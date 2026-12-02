@@ -96,4 +96,4 @@ $ cat focus.json
   </picture>
 </p>
 
-<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 12:15 UTC<!-- LAST_UPDATED:END --></sub>
+<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-02 12:17 UTC<!-- LAST_UPDATED:END --></sub>
