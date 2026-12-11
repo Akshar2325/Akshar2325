@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="4" viewBox="0 0 1000 4" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">2026 progress: 94.14% elapsed</title>
-  <desc id="desc">Day 344 of 365.</desc>
+  <title id="title">2026 progress: 94.42% elapsed</title>
+  <desc id="desc">Day 345 of 365.</desc>
 
   <rect x="0" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
   <rect x="13" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
@@ -75,7 +75,7 @@
   <rect x="897" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
   <rect x="910" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
   <rect x="923" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
-  <rect x="936" y="0" width="6" height="4" rx="2" fill="#1E2832"/>
+  <rect x="936" y="0" width="6" height="4" rx="2" fill="#22C55E"/>
   <rect x="949" y="0" width="6" height="4" rx="2" fill="#1E2832"/>
   <rect x="962" y="0" width="6" height="4" rx="2" fill="#1E2832"/>
   <rect x="975" y="0" width="6" height="4" rx="2" fill="#1E2832"/>
