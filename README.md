@@ -65,9 +65,9 @@ Earlier I led CodeHives, AlgoZenith, and GDSC at GECP, running sessions for 2,00
 ## 2026 in Progress
 
 <!-- YEAR_PROGRESS:START -->
-<p><strong>2026</strong> — 97.34% elapsed · day 356 of 365</p>
+<p><strong>2026</strong> — 97.6% elapsed · day 357 of 365</p>
 
-<p><img src="./assets/year-progress.svg" width="100%" alt="2026 progress bar at 97.34%" /></p>
+<p><img src="./assets/year-progress.svg" width="100%" alt="2026 progress bar at 97.6%" /></p>
 <!-- YEAR_PROGRESS:END -->
 
 <p align="center">
@@ -78,4 +78,4 @@ Earlier I led CodeHives, AlgoZenith, and GDSC at GECP, running sessions for 2,00
   </picture>
 </p>
 
-<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-22 06:34 UTC<!-- LAST_UPDATED:END --></sub>
+<sub>Released under the <a href="./LICENSE">MIT License</a> · refreshed <!-- LAST_UPDATED:START -->2026-12-23 05:50 UTC<!-- LAST_UPDATED:END --></sub>
